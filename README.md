@@ -1,20 +1,18 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# AccuSim · Academic Accounting Interface
 
-# Run and deploy your AI Studio app
+An academic accounting prototype, with a React/Vite interface and a Node/Express server. This repository is best treated as a local demo with fictional data.
 
-This contains everything you need to run your app locally.
+## Front-end setup
 
-View your app in AI Studio: https://ai.studio/apps/drive/18cubBiVsxBFYD2hLxQVZ6IGEXGaG9_u5
+1. Install Node.js and run `npm install`.
+2. If testing features that need Gemini, set your own `GEMINI_API_KEY` in a local `.env.local` file. Never commit credentials.
+3. Run `npm run dev` for the Vite development server. Use `npm run build` for a local build.
 
-## Run Locally
+The package also defines `npm start` for the Express server. Check the server's local configuration separately before starting it; the Vite command alone does not set up its database or external services.
 
-**Prerequisites:**  Node.js
+## Project map
 
+- [`src/`](src/) — application interface and supporting modules.
+- [`api/`](api/) and [`server.js`](server.js) — server-side entry points and API code.
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+Do not use real customer or financial records in this prototype. Production deployment, security, and integration behavior are not verified here.
