@@ -2,12 +2,12 @@
   "users": [
     {
       "id": 1,
-      "company_name": "RR industries",
-      "email": "rajesh02112005@gmail.com",
-      "password": "password123",
-      "business_type": "Retail service",
-      "created_at": "2026-02-22T20:01:31.000Z"
+      "company_name": "Example Demo Company",
+      "email": "demo@example.invalid",
+      "password": "DISABLED_FIXTURE_NOT_A_CREDENTIAL",
+      "business_type": "demo",
+      "created_at": "2025-01-01T00:00:00.000Z"
     }
   ],
-  "message": "Passwords are now saved in plain text."
+  "message": "Synthetic example for local testing. This is not a login account."
 }
